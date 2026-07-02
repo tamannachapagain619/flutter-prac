@@ -24,6 +24,7 @@ class _BottomnavbarState extends State<Bottomnavbar> {
     ];
     return Scaffold(
       bottomNavigationBar: BottomNavigationBar(
+        type: BottomNavigationBarType.fixed,
         currentIndex: currentIndex,
           onTap: (value){
           setState(() {

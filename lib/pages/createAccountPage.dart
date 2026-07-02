@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:my_app/pages/bottomNavBar.dart';
 import 'package:my_app/pages/homepage.dart';
 
 
@@ -44,7 +45,7 @@ class _CreateaccountpageState extends State<Createaccountpage> {
         }
         else{
           Navigator.push(context,
-              MaterialPageRoute(builder: (context)=>Homepage()));
+              MaterialPageRoute(builder: (context)=>Bottomnavbar()));
         }
       });
     }
