@@ -1,8 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:my_app/pages/createAccountPage.dart';
+import 'package:my_app/provider/cartProvider.dart';
+import 'package:provider/provider.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(ChangeNotifierProvider(
+    create: (_)=>Cartprovider(),
+    child: const MyApp()));
 }
 
 class MyApp extends StatelessWidget {

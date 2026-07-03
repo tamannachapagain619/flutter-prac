@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:my_app/provider/cartProvider.dart';
+import 'package:provider/provider.dart';
 
 class Detailpage extends StatefulWidget {
  final Map<String, dynamic> productDetail;
@@ -39,7 +41,13 @@ class _DetailpageState extends State<Detailpage> {
                   ),
                   backgroundColor: Theme.of(context).colorScheme.primary
                 ),
-                  onPressed: (){},
+                  onPressed: (){
+                    Provider.of<Cartprovider>(context,listen: false).addToCart(widget.productDetail);
+
+                    ScaffoldMessenger.of(context).showSnackBar(
+                      SnackBar(content: Text("Product added to cart"))
+                    );
+                  },
                   child: Text("Add Cart", style: TextStyle(
                     color: Colors.white,
                     fontSize: 16
